@@ -77,9 +77,9 @@ WSGI_APPLICATION = 'gym_management.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'gym_membership',
+        'NAME': 'gym_members',
         'USER': 'root',
-        'PASSWORD': 'Shweta@123',
+        'PASSWORD': '14@prachu#2006',
         'HOST': 'localhost',
         'PORT': '3306',
     }
